@@ -7,3 +7,4 @@ We are currently in the initial process of entering information, without much fi
 Please contact us or leave a message in the [issues forum](https://github.com/blurringtheboundaries/blurringtheboundaries.github.io/issues) if you would like us to prioritise access to a particular item.
 
 - [Projects](Projects)
+- [Resources](Resources)
